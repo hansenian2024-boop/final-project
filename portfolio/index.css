@@ -1,9 +1,12 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Serif:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;1,100;1,200;1,300;1,400;1,500;1,600;1,700&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap');
+
 body {
     background-color: #1D84B5;
 }
 
 h1 {
     text-align: center;
+    font-family: Roboto Condensed;
 }
 
 header {
@@ -38,6 +41,7 @@ div{
 
 a {
     text-decoration: none;
+    font-family: IMB Plex Serif;
 }
 
 footer {
@@ -49,11 +53,13 @@ footer {
     width: 40%;
     justify-items: center;
     margin-top: 10px;
+    border: solid 3px black;
 }
 
 p {
     text-align: center;
-    font-family: sans-serif
+    font-family: IMB Plex Serif;
+    font-size: 18px;
 }
 
 a:hover {
@@ -82,5 +88,6 @@ a:hover {
 }
 
 .missionary {
-    padding-left: 30%
+    padding-left: 10%;
+    width: 80%
 }
